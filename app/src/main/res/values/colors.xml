@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#74B9FF</color>
+    <color name="purple_500">#74B9FF</color>
+    <color name="purple_700">#74B9FF</color>
+    <color name="teal_200">#74B9FF</color>
+    <color name="teal_700">#74B9FF</color>
+    <color name="colorD2D2D2">#74B9FF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray">#EFEEEE</color>
+    <color name="darkGrey">#BDA9A9</color>
+    <color name="darkGreyPressed">#EFE7E7</color>
+
+    <color name="yellow">#fcb846</color>
+    <color name="green">#6adb64</color>
+    <color name="green_light">#6adb64</color>
+    <color name="maroon">#d23f5c</color>
+    <color name="blue">#4ab3dd</color>
+    <color name="buttonBackground">#4ab3dd</color>
+    <color name="red">#f40b36</color>
+    <color name="light_green">#EFF9EF</color>
+    <color name="mulled_wine">#484765</color>
+    <color name="compass_foreground_color">#87CEFA</color>
+    <color name="compass_background_color">#f8f8ff</color>
+    <color name="compass_text_secondary_color">#484765</color>
+    <color name="compass_text_primary_color">#313052</color>
+    <color name="compass_accent_color">#f40b36</color>
+    <color name="mirage">#161429</color>
+    <color name="transparent_color">#90000000</color>
+    <color name="transparent_color_50">#50000000</color>
+    <color name="transparent_color_90">#80000000</color>
+    <color name="anzac">#dfa437</color>
+    <color name="black_overlay">#66000000</color>
+    <color name="scarpaflow">#b9b8bf</color>
+    <color name="caribbeangreen">#00c783</color>
+    <color name="newb">#00c783</color>
+    <color name="light_gray">#adadad</color>
+    <color name="maincolor">#241E6D</color>
+</resources>

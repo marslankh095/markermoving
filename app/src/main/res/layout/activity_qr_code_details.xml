@@ -1,0 +1,543 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+    <!-- ConstraintLayout inside LinearLayout -->
+
+    <ImageView
+        android:layout_width="139dp"
+        android:layout_height="139dp"
+        android:layout_gravity="center"
+        android:layout_margin="6dp"
+        android:src="@drawable/dataadded"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!-- HorizontalScrollView inside ConstraintLayout -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fillViewport="true"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/evtvnew"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="start"
+                    android:layout_margin="8dp"
+                    android:text="E-bilty Details "
+                    android:textColor="#363636"
+                    android:textSize="24dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+                <!-- First Card -->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/cv_supplier_1"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="8dp"
+                        android:backgroundTint="#DEEFFC"
+                        app:cardCornerRadius="7dp"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+                            xmlns:app="http://schemas.android.com/apk/res-auto"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:padding="4dp">
+
+                            <ImageView
+                                android:id="@+id/truck_icon_1"
+                                android:layout_width="39dp"
+                                android:layout_height="39dp"
+                                android:layout_margin="6dp"
+                                android:src="@drawable/ic_small_truck"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <TextView
+                                android:id="@+id/center_text_new"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/pop_li"
+                                android:text="Supplier IMporter details"
+                                android:textColor="#363636"
+                                android:textSize="21sp"
+                                app:layout_constraintEnd_toStartOf="@id/dropdown_icon_1"
+                                app:layout_constraintHorizontal_bias="0.5"
+                                app:layout_constraintStart_toEndOf="@id/truck_icon_1"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <ImageView
+                                android:id="@+id/dropdown_icon_1"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:layout_margin="7dp"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:src="@drawable/ic_dropdown_icon"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <!-- Container for dropdown details -->
+                            <LinearLayout
+                                android:id="@+id/details_container"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="15dp"
+                                android:background="#FFFFFF"
+                                android:orientation="vertical"
+                                android:padding="13dp"
+                                android:visibility="gone"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toBottomOf="@id/center_text_new">
+
+                                <TextView
+                                    android:id="@+id/supplier_id_text"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Supplier ID: "
+                                    android:textSize="16sp" />
+
+                                <TextView
+                                    android:id="@+id/business_name_text"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Business Name: "
+                                    android:textSize="16sp" />
+
+                                <TextView
+                                    android:id="@+id/business_address_text"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Business Address: "
+                                    android:textSize="16sp" />
+
+                                <TextView
+                                    android:id="@+id/cnic_text"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="CNIC: "
+                                    android:textSize="16sp" />
+
+                                <TextView
+                                    android:id="@+id/email_text"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Email: "
+                                    android:textSize="16sp" />
+
+                                <TextView
+                                    android:id="@+id/ntn_text"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="NTN: "
+                                    android:textSize="16sp" />
+
+                                <TextView
+                                    android:id="@+id/phone_text"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Phone No: "
+                                    android:textSize="16sp" />
+
+                                <TextView
+                                    android:id="@+id/strn_text"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="STRN: "
+                                    android:textSize="16sp" />
+
+                                <TextView
+                                    android:id="@+id/type_text"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Type: "
+                                    android:textSize="16sp" />
+
+                            </LinearLayout>
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                    </androidx.cardview.widget.CardView>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/cv_recipient"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="8dp"
+                        android:backgroundTint="#DEEFFC"
+                        app:cardCornerRadius="7dp"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+                            xmlns:app="http://schemas.android.com/apk/res-auto"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:padding="4dp">
+
+                            <ImageView
+                                android:id="@+id/truck_icon_recipient"
+                                android:layout_width="39dp"
+                                android:layout_height="39dp"
+                                android:layout_margin="6dp"
+                                android:src="@drawable/ic_small_truck"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <TextView
+                                android:id="@+id/center_text_recipient"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/pop_li"
+                                android:text="Recipient Details"
+                                android:textColor="#363636"
+                                android:textSize="21sp"
+                                app:layout_constraintEnd_toStartOf="@id/dropdown_icon_recipient"
+                                app:layout_constraintHorizontal_bias="0.5"
+                                app:layout_constraintStart_toEndOf="@id/truck_icon_recipient"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <ImageView
+                                android:id="@+id/dropdown_icon_recipient"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:layout_margin="7dp"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:src="@drawable/ic_dropdown_icon"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <LinearLayout
+                                android:id="@+id/details_container_recipient"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="15dp"
+                                android:background="#FFFFFF"
+                                android:orientation="vertical"
+                                android:padding="13dp"
+                                android:visibility="gone"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toBottomOf="@id/center_text_recipient">
+
+                                <TextView
+                                    android:id="@+id/recipient_id"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Recipient ID: "
+                                    android:textSize="16sp" />
+
+                                <TextView
+                                    android:id="@+id/recipient_business_name"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Business Name: "
+                                    android:textSize="16sp" />
+
+                                <TextView
+                                    android:id="@+id/recipient_business_address"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Business Address: "
+                                    android:textSize="16sp" />
+
+                                <TextView
+                                    android:id="@+id/recipient_cnic"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="CNIC: "
+                                    android:textSize="16sp" />
+
+                                <TextView
+                                    android:id="@+id/recipient_email"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Email: "
+                                    android:textSize="16sp" />
+
+                                <TextView
+                                    android:id="@+id/recipient_ntn"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="NTN: "
+                                    android:textSize="16sp" />
+
+                                <TextView
+                                    android:id="@+id/recipient_phone"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Phone No: "
+                                    android:textSize="16sp" />
+
+                                <TextView
+                                    android:id="@+id/recipient_strn"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="STRN: "
+                                    android:textSize="16sp" />
+
+                                <TextView
+                                    android:id="@+id/recipient_type"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Type: "
+                                    android:textSize="16sp" />
+
+                            </LinearLayout>
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                    </androidx.cardview.widget.CardView>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/cv_vehicle"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="8dp"
+                        android:backgroundTint="#DEEFFC"
+                        app:cardCornerRadius="7dp"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+                            xmlns:app="http://schemas.android.com/apk/res-auto"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:padding="4dp">
+
+                            <ImageView
+                                android:id="@+id/truck_icon_vehicle"
+                                android:layout_width="39dp"
+                                android:layout_height="39dp"
+                                android:layout_margin="6dp"
+                                android:src="@drawable/ic_small_truck"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <TextView
+                                android:id="@+id/center_text_vehicle"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/pop_li"
+                                android:text="Vehicle Details"
+                                android:textColor="#363636"
+                                android:textSize="21sp"
+
+                                app:layout_constraintEnd_toStartOf="@id/dropdown_icon_vehicle"
+                                app:layout_constraintHorizontal_bias="0.5"
+                                app:layout_constraintStart_toEndOf="@id/truck_icon_vehicle"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <ImageView
+                                android:id="@+id/dropdown_icon_vehicle"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:layout_margin="7dp"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:src="@drawable/ic_dropdown_icon"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <LinearLayout
+                                android:id="@+id/details_container_vehicle"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="15dp"
+                                android:background="#FFFFFF"
+                                android:orientation="vertical"
+                                android:padding="13dp"
+                                android:visibility="gone"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toBottomOf="@id/center_text_vehicle">
+
+                                <TextView
+                                    android:id="@+id/vehicle_no"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Vehicle No: "
+                                    android:textSize="16sp" />
+
+                                <TextView
+                                    android:id="@+id/vehicle_chassis_no"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Chassis No: "
+                                    android:textSize="16sp" />
+
+                                <TextView
+                                    android:id="@+id/driver_name"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Driver Name: "
+                                    android:textSize="16sp" />
+
+                                <TextView
+                                    android:id="@+id/route_info"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Route Info: "
+                                    android:textSize="16sp" />
+
+                                <TextView
+                                    android:id="@+id/change_option"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Change Option: "
+                                    android:textSize="16sp" />
+
+                            </LinearLayout>
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                    </androidx.cardview.widget.CardView>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/goods_cv_supplier_1"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="8dp"
+                        android:backgroundTint="#DEEFFC"
+                        app:cardCornerRadius="7dp"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+                            xmlns:app="http://schemas.android.com/apk/res-auto"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:padding="4dp">
+
+                            <ImageView
+                                android:id="@+id/goods_truck_icon"
+                                android:layout_width="39dp"
+                                android:layout_height="39dp"
+                                android:layout_margin="6dp"
+                                android:src="@drawable/ic_small_truck"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <TextView
+                                android:id="@+id/goods_center_text"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/pop_li"
+                                android:text="Supplier Goods Info"
+                                android:textColor="#363636"
+                                android:textSize="21sp"
+                                app:layout_constraintEnd_toStartOf="@id/goods_dropdown_icon"
+                                app:layout_constraintHorizontal_bias="0.5"
+                                app:layout_constraintStart_toEndOf="@id/goods_truck_icon"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <ImageView
+                                android:id="@+id/goods_dropdown_icon"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:layout_margin="7dp"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:src="@drawable/ic_dropdown_icon"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <!-- Container for dropdown details -->
+                            <LinearLayout
+                                android:id="@+id/goods_details_container"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="15dp"
+                                android:background="#FFFFFF"
+                                android:orientation="vertical"
+                                android:padding="13dp"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toBottomOf="@id/goods_center_text">
+                                <!-- Updated Goods Description Fields -->
+                                <TextView
+                                    android:id="@+id/goods_destination"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Destination: "
+                                    android:textSize="16sp" />
+
+                                <TextView
+                                    android:id="@+id/goods_description"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Goods Description: "
+                                    android:textSize="16sp" />
+
+                                <TextView
+                                    android:id="@+id/goods_origin"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Origin: "
+                                    android:textSize="16sp" />
+
+                                <TextView
+                                    android:id="@+id/goods_quantity"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Quantity: "
+                                    android:textSize="16sp" />
+
+                                <TextView
+                                    android:id="@+id/goods_value"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Value: "
+                                    android:textSize="16sp" />
+
+                            </LinearLayout>
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                    </androidx.cardview.widget.CardView>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </LinearLayout>
+        </ScrollView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</LinearLayout>

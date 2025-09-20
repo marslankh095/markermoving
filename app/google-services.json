@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "585542549353",
+    "firebase_url": "https://truck-6fd1e-default-rtdb.firebaseio.com",
+    "project_id": "truck-6fd1e",
+    "storage_bucket": "truck-6fd1e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:585542549353:android:e18519f55d44c24e3d87f8",
+        "android_client_info": {
+          "package_name": "com.sim.truck_arslan_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDK4N0RYgSFWRuWKK_DcEGT_5oTh-sbXFQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:585542549353:android:16194053529791753d87f8",
+        "android_client_info": {
+          "package_name": "com.track.kwick_tracking_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDK4N0RYgSFWRuWKK_DcEGT_5oTh-sbXFQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
